@@ -65,7 +65,6 @@ I created this Excel MIS system to demonstrate my understanding of Service Desk 
 - Microsoft Excel
 - VLOOKUP
 - IF Formula
-- Pivot Tables
 - Conditional Formatting
 - Data Validation
 - Charts & Graphs
